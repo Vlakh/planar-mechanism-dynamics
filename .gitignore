@@ -1,0 +1,26 @@
+# Delphi build output
+Win32/
+Win64/
+__history/
+ModelSupport_*/
+*.dcu
+*.dcp
+*.bpl
+*.map
+*.rsm
+*.tds
+*.obj
+*.exe
+*.dll
+
+# Local IDE state
+*.identcache
+*.dproj.local
+*.groupproj.local
+*.tvsconfig
+*.vlb
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini

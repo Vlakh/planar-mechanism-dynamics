@@ -1,0 +1,5 @@
+*.pas text working-tree-encoding=CP1251 eol=crlf
+*.dpr text eol=crlf
+*.dfm text eol=crlf
+*.dproj text eol=crlf
+*.md text eol=lf
